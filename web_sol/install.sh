@@ -96,7 +96,7 @@ echo "INSS DEV SOLANA: esta dev coin pode ser obtida a cada 8 horas, 2 drops de 
 echo "INSS = Institutional Network Solana Secret..."
 
 # Exemplo de URL de consulta
-echo "Exemplo URL: http://your_server/consulta.php?apikey=2f4164616e614e61&command=your_command_here"
+echo "Exemplo URL: http://your_server/consulta.php?apikey=SUA_CHAVE_AQUI&command=your_command_here"
 
 # Melhorias de segurança recomendadas para API Key em PHP
 echo "Segurança Aprimorada (Recomendado):"
