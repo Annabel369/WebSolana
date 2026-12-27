@@ -3,7 +3,7 @@
 $host = 'localhost';
 $dbname = 'banco';
 $username = 'root';
-$password = '0073007';
+$password = 'SUA_SENHA_AQUI';
 
 try {
     // Conectar ao banco de dados
@@ -44,7 +44,7 @@ if ($stmt->fetch()) {
 }
 
 // ---- Autenticação da API ----
-$fraseSecreta = "banana";
+$fraseSecreta = "SUA_SENHA_AQUI";
 $hashBinarioCompletoEsperado = hash('sha256', $fraseSecreta, true);
 $hashBinario64BitsEsperado = substr($hashBinarioCompletoEsperado, 0, 8);
 $chaveApiCorreta = bin2hex($hashBinario64BitsEsperado);
