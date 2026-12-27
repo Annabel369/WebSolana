@@ -8,7 +8,7 @@ if (!isset($_SESSION["user"])) {
 // Configurações do banco de dados do jogo (solanadev)
 $host = "localhost";
 $user = "root";
-$password = "0073007";
+$password = "SUA_SENHA_AQUI";
 $dbname_jogo = "solanadev";
 $dbname_panda = "panda_full_db";
 
