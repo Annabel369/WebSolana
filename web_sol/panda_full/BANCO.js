@@ -12,7 +12,7 @@ const mysql = require('mysql2');
 const db = mysql.createConnection({
     host: 'debian.tail561849.ts.net',
     user: 'root',
-    password: '0073007',
+    password: 'SUA_SENHA_AQUI',
     database: 'banco'
 });
 
