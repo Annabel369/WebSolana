@@ -4,7 +4,7 @@
 // Configuração do banco de dados
 $host = "localhost"; // Seu hostname MariaDB na tailnet
 $user = "root";                    // Usuário do seu banco de dados
-$password = "0073007";             // Senha do seu banco de dados
+$password = "SUA_SENHA_AQUI";             // Senha do seu banco de dados
 $dbname = "panda_full_db";         // Nome do seu banco de dados
 
 // Caminhos para os certificados do CLIENTE e CA.
