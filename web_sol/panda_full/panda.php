@@ -2,7 +2,7 @@
 // Configurações do banco de dados
 $host = "localhost";
 $user = "root";
-$password = "0073007";
+$password = "SUA_SENHA_AQUI";
 $dbname = "panda_full_db";
 $conn = new mysqli($host, $user, $password, $dbname);
 
