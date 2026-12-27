@@ -9,7 +9,7 @@ if (!isset($_SESSION["user"])) {
 // Conexão com o banco de dados
 $host = "localhost";
 $user = "root";
-$password = "0073007";
+$password = "SUA_SENHA_AQUI";
 $database = "solanadev";
 
 $conn = new mysqli($host, $user, $password, $database);
